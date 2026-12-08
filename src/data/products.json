@@ -1,0 +1,6 @@
+[
+ {"id":"classic-duffle","name":"Classic Leather Duffle","category":"Bags","price":12999,"rating":4.8,"reviews":126,"image":"duffle","color":"Cognac","description":"A classic travel silhouette with a rich cognac finish. An everyday companion for weekends away and everything in between."},
+ {"id":"oxford-shoes","name":"Oxford Leather Shoes","category":"Footwear","price":7499,"rating":4.7,"reviews":512,"image":"shoes","color":"Tan","description":"Clean lines, a timeless Oxford profile and a warm leather finish. A considered addition to your everyday wardrobe."},
+ {"id":"bifold-wallet","name":"Premium Bi-Fold Wallet","category":"Wallets","price":2999,"rating":4.8,"reviews":426,"image":"wallet","color":"Espresso","description":"Keep your everyday essentials together in a simple, beautifully understated bi-fold silhouette."},
+ {"id":"heritage-messenger","name":"Heritage Messenger Bag","category":"Bags","price":8999,"rating":4.7,"reviews":293,"image":"messenger","color":"Cognac","description":"A heritage-inspired messenger with a structured shape and a warm leather finish, made for your daily rhythm."}
+]

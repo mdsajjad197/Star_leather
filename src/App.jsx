@@ -1,0 +1,16 @@
+import {useEffect,useRef} from 'react';
+import {Route,Routes,useLocation} from 'react-router-dom';
+import gsap from 'gsap';
+import {ScrollTrigger} from 'gsap/ScrollTrigger';
+import {useGSAP} from '@gsap/react';
+import Lenis from 'lenis';
+import {Header,Footer} from './components/UI';
+import Home from './pages/Home';
+import {Products,ProductDetails,About,Services,Contact,Wishlist,Cart,NotFound} from './pages/Pages';
+gsap.registerPlugin(ScrollTrigger,useGSAP);
+export default function App(){const location=useLocation(),main=useRef(),lenis=useRef(),initial=useRef(true);
+ useEffect(()=>{const media=matchMedia('(prefers-reduced-motion: reduce)');let cleanup=()=>{};const setup=()=>{cleanup();if(media.matches)return;const smooth=new Lenis({duration:.85,smoothWheel:true,syncTouch:false,anchors:true});lenis.current=smooth;smooth.on('scroll',ScrollTrigger.update);const tick=time=>smooth.raf(time*1000);gsap.ticker.add(tick);cleanup=()=>{gsap.ticker.remove(tick);smooth.destroy();lenis.current=null}};setup();media.addEventListener('change',setup);return()=>{cleanup();media.removeEventListener('change',setup)}},[]);
+ useEffect(()=>{const titles={'/':'Home','/about':'Our Story','/products':'The Collection','/services':'Our Craft','/contact':'Contact','/wishlist':'Wishlist','/cart':'Shopping Bag'};document.title=`${titles[location.pathname]||'The Collection'} | LEATHER SHOP. Ambur`;if(!location.hash){lenis.current?.scrollTo(0,{immediate:true});window.scrollTo(0,0)}else requestAnimationFrame(()=>document.getElementById(location.hash.slice(1))?.scrollIntoView());if(!initial.current)main.current?.focus({preventScroll:true});initial.current=false;},[location.pathname,location.hash]);
+ useGSAP(()=>{const mm=gsap.matchMedia();mm.add('(prefers-reduced-motion: no-preference)',()=>{gsap.from(main.current,{opacity:.2,y:8,duration:.35,clearProps:'all'});if(location.pathname==='/'){gsap.from('.hero h1 span',{y:22,opacity:0,stagger:.09,duration:.65,ease:'power3.out',clearProps:'all'});gsap.from('.hero-image',{opacity:0,duration:.8,clearProps:'opacity'});gsap.to('.hero-image img',{y:12,ease:'none',scrollTrigger:{trigger:'.hero',start:'top top',end:'bottom top',scrub:true}})}gsap.utils.toArray('[data-reveal]').forEach(el=>gsap.from(el,{y:20,opacity:0,duration:.6,ease:'power2.out',scrollTrigger:{trigger:el,start:'top 96%',once:true},clearProps:'all'}));});const refresh=()=>ScrollTrigger.refresh();main.current?.querySelectorAll('img').forEach(img=>img.addEventListener('load',refresh,{once:true}));ScrollTrigger.refresh();return()=>{main.current?.querySelectorAll('img').forEach(img=>img.removeEventListener('load',refresh));mm.revert()};},{scope:main,dependencies:[location.pathname],revertOnUpdate:true});
+ return <div className="site-shell"><a className="skip-link" href="#main">Skip to content</a><Header/><main ref={main} id="main" tabIndex={-1}><Routes><Route path="/" element={<Home/>}/><Route path="/about" element={<About/>}/><Route path="/products" element={<Products/>}/><Route path="/products/:id" element={<ProductDetails/>}/><Route path="/services" element={<Services/>}/><Route path="/contact" element={<Contact/>}/><Route path="/wishlist" element={<Wishlist/>}/><Route path="/cart" element={<Cart/>}/><Route path="*" element={<NotFound/>}/></Routes></main><Footer/></div>
+}

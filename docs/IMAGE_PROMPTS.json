@@ -1,0 +1,51 @@
+{
+  "method": "Built-in image_gen tool",
+  "authorization": "User requested sharper, similar replacement images after reviewing the original asset quality.",
+  "assets": [
+    {
+      "name": "hero",
+      "file": "public/images/hero-clean.webp",
+      "prompt": "Use case: product-mockup. Asset type: high-resolution landscape hero photograph for a premium leather goods website. Generate a 1536x1024 image, photorealistic, crisp natural grain detail. Warm cognac brown leather weekend duffle bag with two rolled handles, stitched panels, aged brass hardware, resting on softly rumpled natural beige linen. Bag occupies the RIGHT HALF of composition, fully in frame. LEFT HALF is clear pale warm ivory studio wall and linen with ample uninterrupted negative space for HTML headline. Soft olive-green leafy branches in far upper-right background, sunlight from upper-left, warm editorial light, tasteful luxury still life. Similar in mood to an Ambur leather shop reference: warm ivory, espresso, cognac, olive. No text, no letters, no logos, no watermark, no badges, no UI. Landscape wide composition."
+    },
+    {
+      "name": "duffle",
+      "file": "public/images/duffle.webp",
+      "prompt": "Use case: product-mockup. Asset type: high-resolution duffle image for a premium leather shop website. A single classic cognac brown leather weekend duffle bag, rolled twin handles, brass hardware, stitched panels, three-quarter view facing left. Entire bag including handles visible with generous space around it. Clean warm matte taupe-beige seamless studio background, soft natural side lighting, subtle grounded shadow. Product centered occupying 70 percent of frame. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "shoes",
+      "file": "public/images/shoes.webp",
+      "prompt": "Use case: product-mockup. Asset type: high-resolution shoes image for a premium leather shop website. A pair of polished cognac brown leather Oxford lace-up dress shoes, dark brown soles, three-quarter angle, toes facing lower left, one shoe slightly behind the other. Both shoes completely visible. Clean warm matte taupe-beige seamless studio background, soft natural side lighting, subtle grounded shadow. Product centered occupying 70 percent of frame. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "wallet",
+      "file": "public/images/wallet.webp",
+      "prompt": "Use case: product-mockup. Asset type: high-resolution wallet image for a premium leather shop website. One premium dark espresso brown leather bi-fold wallet with a small brass press-stud closure tab, subtle stitching, three-quarter front angle, closed. Entire object visible. Clean warm matte taupe-beige seamless studio background, soft natural side lighting, subtle grounded shadow. Product centered occupying 70 percent of frame. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "messenger",
+      "file": "public/images/messenger.webp",
+      "prompt": "Use case: product-mockup. Asset type: high-resolution messenger image for a premium leather shop website. One heritage cognac brown leather messenger satchel, two buckle straps on its front flap, brass hardware, a short handle and neatly arranged shoulder strap, three-quarter front angle. Entire object visible. Clean warm matte taupe-beige seamless studio background, soft natural side lighting, subtle grounded shadow. Product centered occupying 70 percent of frame. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "collection-bags",
+      "file": "public/images/collection-bags.webp",
+      "prompt": "Use case: product-mockup. Asset type: high-resolution collection-bags image for a premium leather shop website. One structured medium cognac brown leather tote handbag, two elegant rolled handles, brass handle attachments, subtle stitching, front three-quarter angle. Entire handbag including handles visible. Clean warm matte taupe-beige seamless studio background, soft natural side lighting, subtle grounded shadow. Product centered occupying 70 percent of frame. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "craftsmanship",
+      "file": "public/images/craftsmanship.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: high-resolution craftsmanship image for a premium leather shop website. Close-up editorial photograph of skilled artisan hands hand-stitching a cognac leather shoe with a needle and waxed thread, dark brown canvas apron, warm wooden workshop. Only hands, workpiece, apron and out-of-focus workshop visible. Authentic hands with anatomically correct fingers, rich leather grain. Horizontal composition with hands centered. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "ambur",
+      "file": "public/images/ambur.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: high-resolution ambur image for a premium leather shop website. An elegant editorial illustration with photographic realism, inspired by a southern Indian town among low green hills, warm cream mosque with one slender minaret among low terracotta-roof buildings and trees, golden late afternoon light. This is an illustrative townscape inspired by Ambur, not a documentary depiction of a specific actual landmark. Wide aerial composition, calm, detailed. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    },
+    {
+      "name": "leather-texture",
+      "file": "public/images/leather-texture.webp",
+      "prompt": "Use case: photorealistic-natural. Asset type: high-resolution leather-texture image for a premium leather shop website. An extreme close-up macro photograph of rich cognac brown leather folded in soft diagonal waves, intricate natural grain and fine creases, warm grazing light, deep espresso shadows. Wide horizontal composition filling frame, no other objects. Landscape 1536x1024. Crisp high resolution, premium editorial product photography, realistic material detail, cognac brown, espresso, warm ivory palette. No text, letters, logos, badges, hearts, frames, watermark or user interface."
+    }
+  ]
+}
