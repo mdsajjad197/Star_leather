@@ -4178,16 +4178,16 @@ select {
     border-color: #4a250e
 }
 
-/* Flex Carousel with invisible liquid glass edge refraction */
-.flex-carousel {
-    padding: 8px 0 44px;
+/* React Bits WebGL FlexCarousel showcase container */
+.flex-showcase {
+    padding: 8px 0 40px;
     overflow: hidden;
     position: relative
 }
 
-.flex-carousel-head {
+.flex-showcase-head {
     max-width: 1440px;
-    margin: 0 auto 20px;
+    margin: 0 auto 12px;
     padding: 0 4.8%;
     display: flex;
     align-items: flex-end;
@@ -4195,176 +4195,39 @@ select {
     gap: 16px
 }
 
-.flex-carousel-head h2 {
+.flex-showcase-head h2 {
     font-size: clamp(22px, 2.2vw, 30px);
     line-height: 1.08
 }
 
-.flex-carousel-stage {
+.flex-showcase-stage {
     position: relative;
-    overflow: hidden;
-    padding: 6px 0
-}
-
-.flex-glass-edge {
-    position: absolute;
-    top: 0;
-    bottom: 0;
-    width: clamp(56px, 11vw, 170px);
-    z-index: 3;
-    pointer-events: none;
-    backdrop-filter: blur(14px) saturate(140%) contrast(1.02);
-    -webkit-backdrop-filter: blur(14px) saturate(140%) contrast(1.02)
-}
-
-.flex-glass-edge.left {
-    left: 0;
-    background: linear-gradient(90deg, rgba(255, 252, 247, .16) 0%, rgba(255, 252, 247, .04) 55%, transparent 100%);
-    -webkit-mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .75) 45%, transparent 100%);
-    mask-image: linear-gradient(90deg, #000 0%, rgba(0, 0, 0, .75) 45%, transparent 100%)
-}
-
-.flex-glass-edge.right {
-    right: 0;
-    background: linear-gradient(270deg, rgba(255, 252, 247, .16) 0%, rgba(255, 252, 247, .04) 55%, transparent 100%);
-    -webkit-mask-image: linear-gradient(270deg, #000 0%, rgba(0, 0, 0, .75) 45%, transparent 100%);
-    mask-image: linear-gradient(270deg, #000 0%, rgba(0, 0, 0, .75) 45%, transparent 100%)
-}
-
-.flex-carousel-viewport {
-    overflow: hidden;
-    -webkit-mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%);
-    mask-image: linear-gradient(90deg, transparent 0%, #000 6%, #000 94%, transparent 100%)
-}
-
-.flex-carousel-track {
-    display: flex;
-    width: max-content;
-    will-change: transform
-}
-
-.flex-carousel-group {
-    display: flex;
-    align-items: stretch;
-    gap: 16px;
-    padding-right: 16px
-}
-
-.flex-carousel-card {
-    position: relative;
-    flex: 0 0 clamp(220px, 22vw, 310px);
-    height: clamp(168px, 16vw, 226px);
-    border-radius: 22px;
-    overflow: hidden;
-    border: 1px solid rgba(220, 203, 182, .75);
-    background: #eadecf;
-    transition: transform .35s cubic-bezier(.22, 1, .36, 1), box-shadow .35s ease, border-color .3s ease
-}
-
-.flex-carousel-card img {
     width: 100%;
-    height: 100%;
-    object-fit: cover;
-    transition: transform .55s cubic-bezier(.22, 1, .36, 1)
+    height: clamp(350px, 40vw, 480px)
 }
 
-.flex-card-glass {
-    position: absolute;
-    left: 10px;
-    right: 10px;
-    bottom: 10px;
-    padding: 9px 12px;
-    border-radius: 14px;
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 10px;
-    background: rgba(252, 247, 240, .72);
-    backdrop-filter: blur(10px) saturate(135%);
-    -webkit-backdrop-filter: blur(10px) saturate(135%);
-    border: 1px solid rgba(255, 255, 255, .55);
+.flex-showcase-stage .flex-carousel__title {
     color: #2c1b10;
-    opacity: .92;
-    transform: translateY(2px);
-    transition: opacity .28s ease, transform .28s ease, background-color .28s ease
+    font-weight: 700;
+    letter-spacing: -.02em
 }
 
-.flex-card-glass span {
-    display: flex;
-    flex-direction: column;
-    min-width: 0
-}
-
-.flex-card-glass small {
-    font-size: 9px;
-    font-weight: 800;
-    letter-spacing: .16em;
-    text-transform: uppercase;
-    color: #7c563a
-}
-
-.flex-card-glass strong {
-    font-size: 12px;
-    font-weight: 800;
-    letter-spacing: -.02em;
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis
-}
-
-.flex-carousel-card:hover {
-    transform: translateY(-4px);
-    border-color: #b79c7d;
-    box-shadow: 0 14px 28px rgba(48, 32, 22, .14)
-}
-
-.flex-carousel-card:hover img {
-    transform: scale(1.06)
-}
-
-.flex-carousel-card:hover .flex-card-glass {
-    opacity: 1;
-    transform: translateY(0);
-    background: rgba(252, 247, 240, .86)
+.flex-showcase-stage .flex-carousel__subtitle,
+.flex-showcase-stage .flex-carousel__count {
+    color: #645b52
 }
 
 @media(max-width:700px) {
-    .flex-carousel {
-        padding: 4px 0 32px
+    .flex-showcase {
+        padding: 4px 0 28px
     }
 
-    .flex-carousel-head {
+    .flex-showcase-head {
         padding: 0 5%;
-        margin-bottom: 14px
+        margin-bottom: 8px
     }
 
-    .flex-carousel-card {
-        flex: 0 0 210px;
-        height: 158px;
-        border-radius: 18px
-    }
-
-    .flex-carousel-group {
-        gap: 12px;
-        padding-right: 12px
-    }
-}
-
-@media(prefers-reduced-motion:reduce) {
-    .flex-carousel-viewport {
-        overflow-x: auto;
-        scrollbar-width: none;
-        padding: 0 4.8%;
-        -webkit-mask-image: none;
-        mask-image: none
-    }
-
-    .flex-carousel-viewport::-webkit-scrollbar {
-        display: none
-    }
-
-    .flex-glass-edge,
-    .flex-carousel-group[aria-hidden="true"] {
-        display: none
+    .flex-showcase-stage {
+        height: 320px
     }
 }
